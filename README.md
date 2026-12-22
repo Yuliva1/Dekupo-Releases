@@ -12,7 +12,7 @@ olarak **dikey 9:16 shorts** kliplerine çeviren, tamamen **bilgisayarında
   renkli, etiket/bant, büyüyen kelime, kelime kelime belirme… Türkçe harfleri tam
   destekleyen fontlar uygulamayla gelir
 - Başlık bandı, filigran; altyazıyı önizlemede tutup istediğin yere sürükleme
-  (önizlemede ne görürsen videoda o çıkar)
+  (önizlemede ne görürsen videoda o çıkar); istemediğin altyazıyı tıklayıp `Del` ile silme
 - **Kurgu masası:** zaman çizelgesi, kesim (jump cut), kadraj anahtar kareleri,
   yakınlaştırma, bip, sessizlikleri tek tıkla kesme, altyazı zamanını sürükleyerek
   kaydırma, TikTok/Shorts/Reels güvenli alan kılavuzu
