@@ -17,28 +17,39 @@ olarak **dikey 9:16 shorts** kliplerine çeviren, tamamen **bilgisayarında
 - **Gürültü temizleme:** fan, hışırtı ve uğultuyu kısar, konuşmaya dokunmaz
 - **Paylaş:** YouTube'a uygulamadan yükle; TikTok sayfasını, başlığı ve videoyu
   hazır getir
-- Başlık bandı, filigran; altyazıyı önizlemede tutup istediğin yere sürükleme
-  (önizlemede ne görürsen videoda o çıkar); istemediğin altyazıyı tıklayıp `Del` ile silme
+- **Şablonlar:** Haber, Son dakika, Oyun, Podcast, Sinema… Tek tıkla altyazı, başlık,
+  renk ve geçiş birlikte değişir. Kendi görünümünü şablon yapıp her videoda kullan
+- **Başlık ve yazılar:** başlığı kendin yaz ya da konuşmadan çıkan fikirlerden birini
+  alıp değiştir. 12 yazı stili; önizlemede tut taşı, köşesinden büyüt, çift tıklayıp
+  yerinde yaz. İstediğin ana serbest yazı ekle
+- **Filtreler ve geçişler:** 11 hazır renk, elle renk ayarı, kesiklerde yakınlaşma,
+  flaş, kararma ya da titreme
+- **Hız ve ses efektleri:** klibi ya da tek bir parçayı yavaşlat / hızlandır (ses
+  incelmez); 12 hazır ses efekti ya da kendi seslerin
 - **Klip editörü:** kesim (jump cut), sessizlikleri tek tıkla kesme, zamanla kayan
   kadraj, yakınlaştırma, bip, altyazıyı satır satır düzeltme ve zamanını sürükleyerek
-  kaydırma, her adımı geri alma, TikTok/Shorts/Reels güvenli alan kılavuzu. Uygulama
-  kapansa bile kaydetmediğin düzenleme kaybolmaz
+  kaydırma, sağ tık menüleri, büyük önizleme, her adımı geri alma. Önizlemede ne
+  görürsen videoda o çıkar; uygulama kapansa bile kaydetmediğin düzenleme kaybolmaz
 - **Arka plan müziği:** konuşma olunca kendiliğinden kısılır
 - **Derleme videosu:** seçtiğin klipleri tek videoda birleştir
 - **Otomasyon:** OBS kayıt klasörünü izle, Kick/YouTube kanallarını takip et —
   yayını kapat, klipler hazır olsun; bitince Windows bildirimi
 - Beğendiğin/beğenmediğin kliplerden öğrenir (isteğe bağlı)
-- Bütün klavye kısayolları Ayarlar'dan değiştirilebilir
+- Dört tema, sekiz vurgu rengi; bütün klavye kısayolları değiştirilebilir
 - İşlenirken kalan süreyi gösterir; ekran kartı olmayan bilgisayarda hızlı modeli kendisi seçer
 - Türkçe ve İngilizce arayüz
+
+| Şablonlar | Filtreler |
+|---|---|
+| ![Şablonlar](docs/sablonlar.jpg) | ![Renk filtreleri](docs/filtreler.jpg) |
 
 | Klipler | Yeni video |
 |---|---|
 | ![Bir videonun klipleri](docs/klipler.jpg) | ![Yeni video](docs/yeni-video.jpg) |
 
-| Kitaplık | Otomasyon |
+| Kitaplık | Açık tema |
 |---|---|
-| ![Kitaplık](docs/kitaplik.jpg) | ![Otomasyon](docs/otomasyon.jpg) |
+| ![Kitaplık](docs/kitaplik.jpg) | ![Açık temada editör](docs/acik-tema.jpg) |
 
 ## İndir
 
