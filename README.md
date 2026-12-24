@@ -6,38 +6,59 @@ olarak **dikey 9:16 shorts** kliplerine çeviren, tamamen **bilgisayarında
 
 ![Klip editörü](docs/editor.jpg)
 
-- Konuşmayı yazıya döker (Whisper), heyecanlı/komik anları bulur
-- Yüz/hareket takipli kadraj, kamera-üstte oyun-altta düzen, iki kişiyi üst üste
-  gösteren podcast düzeni
-- **17 altyazı stili**, canlı önizlemeli galeriden: kutulu vurgu, tek dev kelime,
-  renkli, etiket/bant, büyüyen kelime, kelime kelime belirme… Türkçe harfleri tam
-  destekleyen fontlar uygulamayla gelir. Kendi stilini kaydet, tek tıkla kullan
-- **İngilizce altyazı:** Türkçe konuşmayı İngilizce altyazıya çevirir (internetsiz)
-- **Logo, resim ve emoji:** önizlemede sürükle, köşesinden büyüt
-- **Gürültü temizleme:** fan, hışırtı ve uğultuyu kısar, konuşmaya dokunmaz
-- **Paylaş:** YouTube'a uygulamadan yükle; TikTok sayfasını, başlığı ve videoyu
-  hazır getir
-- **Şablonlar:** Haber, Son dakika, Oyun, Podcast, Sinema… Tek tıkla altyazı, başlık,
-  renk ve geçiş birlikte değişir. Kendi görünümünü şablon yapıp her videoda kullan
-- **Başlık ve yazılar:** başlığı kendin yaz ya da konuşmadan çıkan fikirlerden birini
-  alıp değiştir. 12 yazı stili; önizlemede tut taşı, köşesinden büyüt, çift tıklayıp
-  yerinde yaz. İstediğin ana serbest yazı ekle
-- **Filtreler ve geçişler:** 11 hazır renk, elle renk ayarı, kesiklerde yakınlaşma,
-  flaş, kararma ya da titreme
-- **Hız ve ses efektleri:** klibi ya da tek bir parçayı yavaşlat / hızlandır (ses
-  incelmez); 12 hazır ses efekti ya da kendi seslerin
-- **Klip editörü:** kesim (jump cut), sessizlikleri tek tıkla kesme, zamanla kayan
-  kadraj, yakınlaştırma, bip, altyazıyı satır satır düzeltme ve zamanını sürükleyerek
-  kaydırma, sağ tık menüleri, büyük önizleme, her adımı geri alma. Önizlemede ne
-  görürsen videoda o çıkar; uygulama kapansa bile kaydetmediğin düzenleme kaybolmaz
-- **Arka plan müziği:** konuşma olunca kendiliğinden kısılır
-- **Derleme videosu:** seçtiğin klipleri tek videoda birleştir
-- **Otomasyon:** OBS kayıt klasörünü izle, Kick/YouTube kanallarını takip et —
-  yayını kapat, klipler hazır olsun; bitince Windows bildirimi
-- Beğendiğin/beğenmediğin kliplerden öğrenir (isteğe bağlı)
-- Dört tema, sekiz vurgu rengi; bütün klavye kısayolları değiştirilebilir
-- İşlenirken kalan süreyi gösterir; ekran kartı olmayan bilgisayarda hızlı modeli kendisi seçer
-- Türkçe ve İngilizce arayüz
+## Klipleri kendisi bulur
+
+- Konuşmayı yazıya döker (Whisper), heyecanlı ve komik anları bulur; yayın chat'ini de okur
+- Yüz/hareket takipli kadraj; kamera üstte oyun altta, oyunun üstünde yuvarlak kamera ya da
+  iki kişiyi üst üste gösteren podcast düzeni
+- **Yayın sürerken klip:** süren bir yayının bağlantısını ver, klipler yayın bitmeden çıkmaya
+  başlasın
+- **Otomasyon:** OBS kayıt klasörünü izle, Kick/YouTube kanallarını takip et. Yayını kapat,
+  klipler hazır olsun. OBS'te kayıt sırasında işaretlediğin anlar doğrudan klip olur
+- **Söz arama:** "çekiliş" yaz, bütün yayınlarında söylendiği anlar çıksın
+- Beğendiğin ve beğenmediğin kliplerden, istersen YouTube izlenmelerinden öğrenir
+
+## Web sayfasını videoya çevirir
+
+![Web sayfasından video](docs/web-sayfasi.jpg)
+
+<sub>Örnek sayfa: Vikipedi, [Mars](https://tr.wikipedia.org/wiki/Mars) (CC BY-SA 4.0)</sub>
+
+- Adresi yaz: haber, Vikipedi, mağaza, X… Sayfa kayar, yaklaşır, önemli cümleleri boyanır
+- 8 çekim (kaydır, yaklaş, vurgula, ışık tut, daktilo, eğik çek, katmanlar, süzül) ve 6 hazır
+  düzen. Sayfada bir yere tıklayıp kendi çekimini eklersin
+- Çerez uyarıları, reklamlar ve üyelik pencereleri gizlenir
+- Dikey, kare ya da yatay; 60 kare; kaydırma, tuş ve kalem sesleriyle
+- Tek başına video olur ya da bir klibin üstüne konur
+
+## Editör
+
+- **Montajı yap:** tek tuşla sessiz yerleri keser, güçlü sözde yaklaşır, geçiş ve ses koyar
+- **17 altyazı stili**, canlı önizlemeli galeriden. Türkçe harfleri tam destekleyen fontlar
+  uygulamayla gelir. Önemli kelimeler büyüyebilir; kendi stilini kaydedersin
+- **İngilizce altyazı:** Türkçe konuşmayı çevirir (internetsiz); istersen iki dil alt alta
+- **Şablonlar:** Haber, Son dakika, Oyun, Podcast, Sinema… Tek tıkla altyazı, başlık, renk ve
+  geçiş birlikte değişir. Kendi şablonunu yap, dosya olarak arkadaşına yolla
+- **Başlık ve yazılar:** 12 stil; önizlemede tut taşı, köşesinden büyüt, çift tıklayıp yerinde yaz
+- **Üstüne koy:** logo, resim, emoji, video, GIF, yeşil perde, akan sohbet, bulanık gizleme
+  kutusu. Hepsi yürüyebilir ya da görüntüdeki bir şeyi takip edebilir
+- **Filtreler ve geçişler:** 11 hazır renk, kendi `.cube` dosyan, elle renk ayarı; kesiklerde
+  yakınlaşma, flaş, kararma ya da titreme
+- **Hız ve tekrar:** klibi ya da tek bir parçayı yavaşlat / hızlandır (ses incelmez), kareyi
+  dondur, tekrar göster, en güçlü anı başa koy
+- **Ses:** 14 hazır ses efekti, mikrofonla konuşma, yazıyı okutma, ses değiştirme, gürültü
+  temizleme, bip, konuşunca kendiliğinden kısılan müzik
+- Sessizlikleri tek tıkla kesme, titremeyi alma, 60 kare çıktı, kapak yapma, her adımı geri alma.
+  Önizlemede ne görürsen videoda o çıkar; uygulama kapansa bile düzenlemen kaybolmaz
+
+## Seç ve paylaş
+
+- **Telefondan seç:** karekodu okut; sağa kaydır olur, sola kaydır olmaz
+- **YouTube:** uygulamadan yükle ya da günlere dağıt (bir kez Google bağlantı dosyası ister,
+  nasıl alınacağı uygulamada yazar). TikTok'ta sayfayı, başlığı ve videoyu hazır getirir
+- Klipleri tek videoda birleştir, MP4 ya da M4V kaydet, Premiere / DaVinci Resolve'a XML gönder
+
+Türkçe ve İngilizce arayüz, dört tema, değiştirilebilen klavye kısayolları.
 
 | Şablonlar | Filtreler |
 |---|---|
@@ -64,10 +85,14 @@ dosyasını indir ve çalıştır. Yönetici izni gerekmez.
 - Windows 10 / 11, 64 bit
 - ~6 GB boş disk (uygulama + konuşma tanıma modeli)
 - İnternet: yalnızca ilk videoda konuşma modelini indirmek için (~1,6–3 GB, bir kez)
+  ve bağlantıdan video alırken ya da web sayfası açarken
+- Web sayfasından video için Microsoft Edge (Windows'ta hazır gelir) ya da Chrome
 - **Önerilen:** NVIDIA ekran kartı (GTX 1060 / RTX 2060 ve üstü). Uygulama
   kartı görürse "GPU paketini indir" önerir; işleme 5–10 kat hızlanır. Kart
   yoksa işlemcide, daha hafif bir modelle çalışır: 1 saatlik yayın güçlü bir
   işlemcide 1 saate yakın sürer. Kalan süre ekranda yazar.
+- AMD ve Intel kartlarıyla video kodlama da var, ama gerçek kartta henüz denenmedi;
+  olmazsa işlemciyle sürer. Konuşma tanıma bu kartlarda işlemcide çalışır.
 
 ## Güncellemeler
 
@@ -94,6 +119,8 @@ dosyasında listelenir (FFmpeg GPL v3 dahil).
 ---
 
 **English:** Shorts Studio turns long streams and videos into vertical 9:16
-shorts with captions, entirely on your Windows PC. Download the latest
-`ShortsStudio-Setup-x.y.z.exe` from **Releases**. The interface switches to
-English automatically when Windows isn't Turkish (or pick it in Settings).
+shorts with captions, entirely on your Windows PC. It can also turn a web page
+into a video: it scrolls, zooms and highlights the sentences you pick. Download
+the latest `ShortsStudio-Setup-x.y.z.exe` from **Releases**. The interface
+switches to English automatically when Windows isn't Turkish (or pick it in
+Settings).
