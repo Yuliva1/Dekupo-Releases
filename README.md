@@ -18,6 +18,18 @@ olarak **dikey 9:16 shorts** kliplerine çeviren, tamamen **bilgisayarında
 - **Söz arama:** "çekiliş" yaz, bütün yayınlarında söylendiği anlar çıksın
 - Beğendiğin ve beğenmediğin kliplerden, istersen YouTube izlenmelerinden öğrenir
 
+## Kurgu masası: videonu sıfırdan kur
+
+![Kurgu masası](docs/kurgu.jpg)
+
+- İstediğin kadar görüntü ve ses izi. Böl, jiletle, kaydır, araya koy; tuşlar Premiere'e benzer ve
+  değiştirilebilir
+- 30 efekt, 16 geçiş, filtreler ve ayrıntılı renk, maske, yeşil perde, karışım biçimleri
+- Yer, boy, dönme, opaklık, ses ve efektler anahtar kareyle hareket eder; hız eğrisi ve geri oynatma
+- Hareketli yazılar; konuşmadan kelime kelime altyazı; müziğin vuruşlarına tutunan kesikler
+- Bilgisayarındaki dosyalar, uygulamadaki klipler, mikrofon ve web sayfaları tek çizgide
+- Dikey, yatay, kare; 4K'ya ve 60 kareye kadar. Önizlemede ne görürsen videoda o çıkar
+
 ## Web sayfasını videoya çevirir
 
 ![Web sayfasından video](docs/web-sayfasi.jpg)
@@ -29,9 +41,9 @@ olarak **dikey 9:16 shorts** kliplerine çeviren, tamamen **bilgisayarında
   düzen. Sayfada bir yere tıklayıp kendi çekimini eklersin
 - Çerez uyarıları, reklamlar ve üyelik pencereleri gizlenir
 - Dikey, kare ya da yatay; 60 kare; kaydırma, tuş ve kalem sesleriyle
-- Tek başına video olur ya da bir klibin üstüne konur
+- Tek başına video olur, bir klibin üstüne konur ya da kurgu masasının çizgisine girer
 
-## Editör
+## Klip editörü
 
 - **Montajı yap:** tek tuşla sessiz yerleri keser, güçlü sözde yaklaşır, geçiş ve ses koyar
 - **17 altyazı stili**, canlı önizlemeli galeriden. Türkçe harfleri tam destekleyen fontlar
@@ -86,7 +98,7 @@ dosyasını indir ve çalıştır. Yönetici izni gerekmez.
 - ~6 GB boş disk (uygulama + konuşma tanıma modeli)
 - İnternet: yalnızca ilk videoda konuşma modelini indirmek için (~1,6–3 GB, bir kez)
   ve bağlantıdan video alırken ya da web sayfası açarken
-- Web sayfasından video için Microsoft Edge (Windows'ta hazır gelir) ya da Chrome
+- Web sayfasından video ve kurgu masasından video üretmek için Microsoft Edge (Windows'ta hazır gelir) ya da Chrome
 - **Önerilen:** NVIDIA ekran kartı (GTX 1060 / RTX 2060 ve üstü). Uygulama
   kartı görürse "GPU paketini indir" önerir; işleme 5–10 kat hızlanır. Kart
   yoksa işlemcide, daha hafif bir modelle çalışır: 1 saatlik yayın güçlü bir
