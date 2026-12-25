@@ -29,11 +29,24 @@ olarak **dikey 9:16 shorts** kliplerine çeviren, tamamen **bilgisayarında
 
 - İstediğin kadar görüntü ve ses izi. Böl, jiletle, kaydır, araya koy; tuşlar Premiere'e benzer ve
   değiştirilebilir
-- 30 efekt, 16 geçiş, filtreler ve ayrıntılı renk, maske, yeşil perde, karışım biçimleri
+- 49 efekt, 16 geçiş, filtreler ve ayrıntılı renk, maske, yeşil perde, karışım biçimleri
 - Yer, boy, dönme, opaklık, ses ve efektler anahtar kareyle hareket eder; hız eğrisi ve geri oynatma
 - Hareketli yazılar; konuşmadan kelime kelime altyazı; müziğin vuruşlarına tutunan kesikler
 - Bilgisayarındaki dosyalar, uygulamadaki klipler, mikrofon ve web sayfaları tek çizgide
 - Dikey, yatay, kare; 4K'ya ve 60 kareye kadar. Önizlemede ne görürsen videoda o çıkar
+
+## Hareket masası: yazıyı, şekli, logoyu canlandır
+
+![Hareket masası](docs/hareket.jpg)
+
+- After Effects'e benzer: katmanlar, anahtar kareler, elle çizilen hız eğrileri, maskeler, birbirine bağlı
+  katmanlar, hareket bulanıklığı
+- **12 hazır hareket:** alt bant, başlık açılışı, sayaç, geri sayım, alıntı… Sürükle, yazısını ve rengini değiştir
+- **Tek tıkla canlandır:** girerken, çıkarken ve dururken 32 hareket; harf harf, kelime kelime gelen 16 yazı hareketi
+- Kalemle çiz, SVG logonu aç; çizginin çizilerek belirmesi, renklerinin değişmesi, bir biçimin ötekine dönüşmesi
+- Üç boyutlu katmanlar ve önizlemede tutup döndürdüğün bir kamera
+- Bilenler için formüller: `wiggle`, `loopOut`, `time`…
+- Kurgudaki klipleri seçip tek tuşla harekete çevirebilirsin. Hareket, kurguda tek bir klip gibi durur
 
 ## Web sayfasını videoya çevirir
 
@@ -150,8 +163,9 @@ dosyasında listelenir (FFmpeg GPL v3 dahil).
 ---
 
 **English:** Dekupo turns long streams and videos into vertical 9:16
-shorts with captions, entirely on your Windows PC. It can also turn a web page
-into a video: it scrolls, zooms and highlights the sentences you pick. Download
+shorts with captions, entirely on your Windows PC. It also has a multi-track
+editing desk, a motion graphics desk (layers, keyframes, 3D camera, expressions)
+and can turn a web page into a video. Download
 the latest `Dekupo-Setup-x.y.z.exe` from **Releases**. The interface
 switches to English automatically when Windows isn't Turkish (or pick it in
 Settings).
