@@ -1,8 +1,13 @@
-# Shorts Studio
+<img src="docs/dekupo.png" width="128" align="right" alt="">
+
+# Dekupo
 
 Uzun yayınlarını ve videolarını (YouTube, Kick ya da kendi dosyan) otomatik
 olarak **dikey 9:16 shorts** kliplerine çeviren, tamamen **bilgisayarında
 çalışan** bir Windows uygulaması. Sen paylaşmadıkça videoların hiçbir yere yüklenmez.
+
+> Uygulamanın adı 1.7.0'a kadar **Shorts Studio** idi. Üstüne kurabilirsin: kliplerin, ayarların ve
+> anahtarın aynen kalır.
 
 ![Klip editörü](docs/editor.jpg)
 
@@ -86,7 +91,7 @@ Türkçe ve İngilizce arayüz, dört tema, değiştirilebilen klavye kısayolla
 
 ## İndir
 
-Sağdaki **Releases** bölümünden en son `ShortsStudio-Setup-x.y.z.exe`
+Sağdaki **Releases** bölümünden en son `Dekupo-Setup-x.y.z.exe`
 dosyasını indir ve çalıştır. Yönetici izni gerekmez.
 
 > İlk çalıştırmada Windows "kişisel bilgisayarınızı korudu" diyebilir
@@ -109,6 +114,8 @@ sahibinden iste.
 - İnternet: ilk videoda konuşma modelini indirmek için (~1,6–3 GB, bir kez), bağlantıdan video
   alırken ve web sayfası açarken. Uygulama ayrıca yeni sürüme ve iptal edilen anahtarların
   listesine bakar; bunu yaparken senden bilgi göndermez
+- Discord açıksa profilinde ne yaptığın ve videonun adı görünür. Ayarlar › Genel'den adı gizleyebilir ya da
+  hepsini kapatabilirsin
 - Kullanım anahtarı
 - Web sayfasından video ve kurgu masasından video üretmek için Microsoft Edge (Windows'ta hazır gelir) ya da Chrome
 - **Önerilen:** NVIDIA ekran kartı (GTX 1060 / RTX 2060 ve üstü). Uygulama
@@ -142,9 +149,9 @@ dosyasında listelenir (FFmpeg GPL v3 dahil).
 
 ---
 
-**English:** Shorts Studio turns long streams and videos into vertical 9:16
+**English:** Dekupo turns long streams and videos into vertical 9:16
 shorts with captions, entirely on your Windows PC. It can also turn a web page
 into a video: it scrolls, zooms and highlights the sentences you pick. Download
-the latest `ShortsStudio-Setup-x.y.z.exe` from **Releases**. The interface
+the latest `Dekupo-Setup-x.y.z.exe` from **Releases**. The interface
 switches to English automatically when Windows isn't Turkish (or pick it in
 Settings).

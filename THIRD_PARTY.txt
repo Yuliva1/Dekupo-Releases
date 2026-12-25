@@ -1,4 +1,4 @@
-Shorts Studio — üçüncü taraf bileşenler
+Dekupo — üçüncü taraf bileşenler
 =======================================
 
 Bu paket aşağıdaki açık kaynak bileşenleri içerir ya da ilk kullanımda indirir.
@@ -8,7 +8,7 @@ FFmpeg (bin\ffmpeg.exe, bin\ffprobe.exe)
   Lisans: GNU GPL v3 (--enable-gpl --enable-version3 derlemesi, libx264 dahil)
   Derleme: BtbN/FFmpeg-Builds (https://github.com/BtbN/FFmpeg-Builds)
   Kaynak kod: https://ffmpeg.org/download.html ve https://github.com/BtbN/FFmpeg-Builds
-  FFmpeg ayrı bir program olarak çağrılır; Shorts Studio'ya bağlanmaz (link edilmez).
+  FFmpeg ayrı bir program olarak çağrılır; Dekupo'ya bağlanmaz (link edilmez).
 
 Python (runtime\)            PSF License — https://www.python.org/
 faster-whisper, CTranslate2  MIT — https://github.com/SYSTRAN/faster-whisper
