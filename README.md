@@ -34,6 +34,12 @@ olarak **dikey 9:16 shorts** kliplerine çeviren, tamamen **bilgisayarında
   tek tıkla temizlenir
 - **Çok kamera:** aynı anı çeken videolar seslerinden hizalanır, oynatırken `1`–`9` ile geçersin
 - **Takip:** gösterdiğin kişiyi kadrajda tutar, üstüne mozaik koyar ya da yazıyı peşine takar
+- **Çekim:** fotoğrafı ya da ekran görüntüsünü canlandır. Kamera uzun resmi gezer, yazıya yaklaşır; kalem cümleyi
+  boyar, ışık gösterdiğin yere vurur. Yazının üstünden sürüklemen yeter. Videoda da var
+- **Short'u katman katman aç:** görüntü, altyazı, yazı, resim, renk ve ses ayrı ayrı gelir; hepsi değişir
+- **Birden çok çizgi:** aynı projede ayrı çizgiler, bir çizgi ötekinin içinde
+- Kesikleri klavyeyle kare kare düzelt, kaynağı kurgunun yanında izle, anahtarları klibin üstünde sürükle
+- Medya klasörleri, ses mikseri, renkli ve notlu işaretler, geri alma adımlarının listesi
 - **Müzikle kımıldasın:** klipler vuruşlarla büyür, zıplar, titrer
 - 49 efekt, 30 geçiş, filtreler ve ayrıntılı renk, renk göstergeleri, başka klibe benzetme, maske, yeşil perde
 - Yer, boy, dönme, opaklık, ses ve efektler anahtar kareyle hareket eder; hız eğrisi ve geri oynatma
@@ -65,7 +71,9 @@ olarak **dikey 9:16 shorts** kliplerine çeviren, tamamen **bilgisayarında
 
 - Adresi yaz: haber, Vikipedi, mağaza, X… Sayfa kayar, yaklaşır, önemli cümleleri boyanır
 - 8 çekim (kaydır, yaklaş, vurgula, ışık tut, daktilo, eğik çek, katmanlar, süzül) ve 6 hazır
-  düzen. Sayfada bir yere tıklayıp kendi çekimini eklersin
+  düzen. Sayfada bir yere tıklayıp ya da kutu çizip kendi çekimini eklersin
+- Kapalı bölümler kendiliğinden açılır; başlıklardan ya da arayarak istediğin yere gidersin
+- Bütün sayfayı tek uzun resim olarak kurguya alabilirsin
 - Çerez uyarıları, reklamlar ve üyelik pencereleri gizlenir
 - Dikey, kare ya da yatay; 60 kare; kaydırma, tuş ve kalem sesleriyle
 - Tek başına video olur, bir klibin üstüne konur ya da kurgu masasının çizgisine girer
