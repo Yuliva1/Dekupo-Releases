@@ -92,12 +92,24 @@ dosyasını indir ve çalıştır. Yönetici izni gerekmez.
 > İlk çalıştırmada Windows "kişisel bilgisayarınızı korudu" diyebilir
 > (dosya imzasız). **Ek bilgi → Yine de çalıştır**'a bas.
 
+## Anahtar
+
+Uygulama bir **kullanım anahtarıyla** açılır. Anahtarlar şimdilik elden veriliyor; uygulamanın
+sahibinden iste.
+
+- İlk açılışta gelen ekrana, sana gönderilen mesajı olduğu gibi yapıştırman yeterli
+- Anahtar süreli ya da süresiz olabilir; kalan süre Ayarlar'da yazar
+- Yalnız bir bilgisayara verilecekse, kilit ekranında yazan bilgisayar kodunu gönder
+- Süre dolunca kliplerin ve ayarların silinmez; yeni anahtar girince kaldığın yerden devam edersin
+
 ## Gereksinimler
 
 - Windows 10 / 11, 64 bit
 - ~6 GB boş disk (uygulama + konuşma tanıma modeli)
-- İnternet: yalnızca ilk videoda konuşma modelini indirmek için (~1,6–3 GB, bir kez)
-  ve bağlantıdan video alırken ya da web sayfası açarken
+- İnternet: ilk videoda konuşma modelini indirmek için (~1,6–3 GB, bir kez), bağlantıdan video
+  alırken ve web sayfası açarken. Uygulama ayrıca yeni sürüme ve iptal edilen anahtarların
+  listesine bakar; bunu yaparken senden bilgi göndermez
+- Kullanım anahtarı
 - Web sayfasından video ve kurgu masasından video üretmek için Microsoft Edge (Windows'ta hazır gelir) ya da Chrome
 - **Önerilen:** NVIDIA ekran kartı (GTX 1060 / RTX 2060 ve üstü). Uygulama
   kartı görürse "GPU paketini indir" önerir; işleme 5–10 kat hızlanır. Kart
