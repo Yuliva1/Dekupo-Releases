@@ -27,13 +27,21 @@ olarak **dikey 9:16 shorts** kliplerine çeviren, tamamen **bilgisayarında
 
 ![Kurgu masası](docs/kurgu.jpg)
 
-- İstediğin kadar görüntü ve ses izi. Böl, jiletle, kaydır, araya koy; tuşlar Premiere'e benzer ve
-  değiştirilebilir
-- 49 efekt, 16 geçiş, filtreler ve ayrıntılı renk, maske, yeşil perde, karışım biçimleri
+- İstediğin kadar görüntü ve ses izi. Böl, jiletle, kaydır, araya koy, çekerek hızlandır; istersen tek tıkla
+  Premiere'in tuş düzenine geç
+- **Ara ya da yap** (`Ctrl+F`): efektin, ayarın ya da komutun adını yaz; yerini gösterir ya da hemen yapar
+- **Yazıdan kurgu:** konuşma yazıya dökülür, cümleyi silersen görüntüsü de gider. Sessizlikler ve "ııı"lar
+  tek tıkla temizlenir
+- **Çok kamera:** aynı anı çeken videolar seslerinden hizalanır, oynatırken `1`–`9` ile geçersin
+- **Takip:** gösterdiğin kişiyi kadrajda tutar, üstüne mozaik koyar ya da yazıyı peşine takar
+- **Müzikle kımıldasın:** klipler vuruşlarla büyür, zıplar, titrer
+- 49 efekt, 30 geçiş, filtreler ve ayrıntılı renk, renk göstergeleri, başka klibe benzetme, maske, yeşil perde
 - Yer, boy, dönme, opaklık, ses ve efektler anahtar kareyle hareket eder; hız eğrisi ve geri oynatma
-- Hareketli yazılar; konuşmadan kelime kelime altyazı; müziğin vuruşlarına tutunan kesikler
+- Ekolayzer, düzey eşitleme, ses göstergesi; konuşunca kısılan müzik; kelime kelime altyazı
 - Bilgisayarındaki dosyalar, uygulamadaki klipler, mikrofon ve web sayfaları tek çizgide
-- Dikey, yatay, kare; 4K'ya ve 60 kareye kadar. Önizlemede ne görürsen videoda o çıkar
+- Kendi efekt, geçiş ve hareket hazırların; eski hâllere dönme; medyasıyla tek dosyada taşıma
+- Dikey, kare ve yatay video tek seferde; saydam video; 4K'ya ve 60 kareye kadar. Önizlemede ne görürsen
+  videoda o çıkar. Kurgu Premiere'e XML olarak da gider
 
 ## Hareket masası: yazıyı, şekli, logoyu canlandır
 
@@ -41,7 +49,8 @@ olarak **dikey 9:16 shorts** kliplerine çeviren, tamamen **bilgisayarında
 
 - After Effects'e benzer: katmanlar, anahtar kareler, elle çizilen hız eğrileri, maskeler, birbirine bağlı
   katmanlar, hareket bulanıklığı
-- **12 hazır hareket:** alt bant, başlık açılışı, sayaç, geri sayım, alıntı… Sürükle, yazısını ve rengini değiştir
+- **45 hazır hareket:** alt bant, haber bandı, bitiş ekranı, mesajlaşma, anket, grafik, elle çizilmiş oklar… Sürükle,
+  yazısını ve rengini değiştir
 - **Tek tıkla canlandır:** girerken, çıkarken ve dururken 32 hareket; harf harf, kelime kelime gelen 16 yazı hareketi
 - Kalemle çiz, SVG logonu aç; çizginin çizilerek belirmesi, renklerinin değişmesi, bir biçimin ötekine dönüşmesi
 - Üç boyutlu katmanlar ve önizlemede tutup döndürdüğün bir kamera
@@ -76,7 +85,7 @@ olarak **dikey 9:16 shorts** kliplerine çeviren, tamamen **bilgisayarında
   yakınlaşma, flaş, kararma ya da titreme
 - **Hız ve tekrar:** klibi ya da tek bir parçayı yavaşlat / hızlandır (ses incelmez), kareyi
   dondur, tekrar göster, en güçlü anı başa koy
-- **Ses:** 14 hazır ses efekti, mikrofonla konuşma, yazıyı okutma, ses değiştirme, gürültü
+- **Ses:** 19 hazır ses efekti, mikrofonla konuşma, yazıyı okutma, ses değiştirme, gürültü
   temizleme, bip, konuşunca kendiliğinden kısılan müzik
 - Sessizlikleri tek tıkla kesme, titremeyi alma, 60 kare çıktı, kapak yapma, her adımı geri alma.
   Önizlemede ne görürsen videoda o çıkar; uygulama kapansa bile düzenlemen kaybolmaz
@@ -164,8 +173,9 @@ dosyasında listelenir (FFmpeg GPL v3 dahil).
 
 **English:** Dekupo turns long streams and videos into vertical 9:16
 shorts with captions, entirely on your Windows PC. It also has a multi-track
-editing desk, a motion graphics desk (layers, keyframes, 3D camera, expressions)
-and can turn a web page into a video. Download
+editing desk (text-based editing, multi-camera, tracking, Premiere XML export), a
+motion graphics desk (layers, keyframes, 3D camera, expressions) and can turn a web
+page into a video. Download
 the latest `Dekupo-Setup-x.y.z.exe` from **Releases**. The interface
 switches to English automatically when Windows isn't Turkish (or pick it in
 Settings).
