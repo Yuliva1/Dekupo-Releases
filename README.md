@@ -109,6 +109,9 @@ Arayüz Türkçe ve İngilizce, dört teması var.
 ve web sayfası açarken gerekir. Uygulama açılışta yeni sürüme ve iptal edilmiş anahtarların listesine bakar,
 bunu yaparken senden bilgi göndermez.
 
+Üst çubuktaki saat Dekupo'da ne kadar zaman geçirdiğini gösterir. Bu süre yalnız kendi bilgisayarında durur,
+uygulamayı kaldırıp yeniden kursan da kaybolmaz.
+
 Discord açıksa profilinde Dekupo'da ne yaptığın ve videonun adı görünür. Ayarlar › Genel'den adı
 gizleyebilir ya da hepsini kapatabilirsin.
 
