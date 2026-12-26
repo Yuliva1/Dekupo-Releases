@@ -27,6 +27,9 @@ olarak **dikey 9:16 shorts** kliplerine çeviren, tamamen **bilgisayarında
 
 ![Kurgu masası](docs/kurgu.jpg)
 
+- **Şablonlar:** önce ve sonra, en iyi üç an, slayt, tepki, ürün tanıtımı… Dosyalarını bırak, yerlerine otursunlar.
+  Kendi kurgunu da şablon yapabilirsin
+- **Marka:** renklerin, kendi yazı tiplerin ve logon bir kez girilir, bütün hazırlar onlarla gelir
 - İstediğin kadar görüntü ve ses izi. Böl, jiletle, kaydır, araya koy, çekerek hızlandır; istersen tek tıkla
   Premiere'in tuş düzenine geç
 - **Ara ya da yap** (`Ctrl+F`): efektin, ayarın ya da komutun adını yaz; yerini gösterir ya da hemen yapar
@@ -34,6 +37,7 @@ olarak **dikey 9:16 shorts** kliplerine çeviren, tamamen **bilgisayarında
   tek tıkla temizlenir
 - **Çok kamera:** aynı anı çeken videolar seslerinden hizalanır, oynatırken `1`–`9` ile geçersin
 - **Takip:** gösterdiğin kişiyi kadrajda tutar, üstüne mozaik koyar ya da yazıyı peşine takar
+- **Sözlere göre görüntü:** klasöründeki `araba.mp4`, araba denince ekrana gelir
 - **Çekim:** fotoğrafı ya da ekran görüntüsünü canlandır. Kamera uzun resmi gezer, yazıya yaklaşır; kalem cümleyi
   boyar, ışık gösterdiğin yere vurur. Yazının üstünden sürüklemen yeter. Videoda da var
 - **Short'u katman katman aç:** görüntü, altyazı, yazı, resim, renk ve ses ayrı ayrı gelir; hepsi değişir
@@ -41,7 +45,7 @@ olarak **dikey 9:16 shorts** kliplerine çeviren, tamamen **bilgisayarında
 - Kesikleri klavyeyle kare kare düzelt, kaynağı kurgunun yanında izle, anahtarları klibin üstünde sürükle
 - Medya klasörleri, ses mikseri, renkli ve notlu işaretler, geri alma adımlarının listesi
 - **Müzikle kımıldasın:** klipler vuruşlarla büyür, zıplar, titrer
-- 49 efekt, 30 geçiş, filtreler ve ayrıntılı renk, renk göstergeleri, başka klibe benzetme, maske, yeşil perde
+- 49 efekt, 46 geçiş, filtreler ve ayrıntılı renk, renk göstergeleri, başka klibe benzetme, maske, yeşil perde
 - Yer, boy, dönme, opaklık, ses ve efektler anahtar kareyle hareket eder; hız eğrisi ve geri oynatma
 - Ekolayzer, düzey eşitleme, ses göstergesi; konuşunca kısılan müzik; kelime kelime altyazı
 - Bilgisayarındaki dosyalar, uygulamadaki klipler, mikrofon ve web sayfaları tek çizgide
@@ -55,11 +59,13 @@ olarak **dikey 9:16 shorts** kliplerine çeviren, tamamen **bilgisayarında
 
 - After Effects'e benzer: katmanlar, anahtar kareler, elle çizilen hız eğrileri, maskeler, birbirine bağlı
   katmanlar, hareket bulanıklığı
-- **45 hazır hareket:** alt bant, haber bandı, bitiş ekranı, mesajlaşma, anket, grafik, elle çizilmiş oklar… Sürükle,
+- **53 hazır hareket:** alt bant, haber bandı, bitiş ekranı, mesajlaşma, anket, grafik, konfeti, elle çizilmiş oklar… Sürükle,
   yazısını ve rengini değiştir
 - **Tek tıkla canlandır:** girerken, çıkarken ve dururken 32 hareket; harf harf, kelime kelime gelen 16 yazı hareketi
 - Kalemle çiz, SVG logonu aç; çizginin çizilerek belirmesi, renklerinin değişmesi, bir biçimin ötekine dönüşmesi
-- Üç boyutlu katmanlar ve önizlemede tutup döndürdüğün bir kamera
+- Üç boyutlu katmanlar, kalınlığı olan yazılar ve önizlemede tutup döndürdüğün bir kamera
+- Parçacıklar (kar, kıvılcım, konfeti, kendi resmin), müziği dinleyen ses dalgası, daire ya da çizdiğin yol üstünde yazı
+- Videodaki bir şeyi göster, katman peşinden gitsin
 - Bilenler için formüller: `wiggle`, `loopOut`, `time`…
 - Kurgudaki klipleri seçip tek tuşla harekete çevirebilirsin. Hareket, kurguda tek bir klip gibi durur
 
@@ -70,9 +76,11 @@ olarak **dikey 9:16 shorts** kliplerine çeviren, tamamen **bilgisayarında
 <sub>Örnek sayfa: Vikipedi, [Mars](https://tr.wikipedia.org/wiki/Mars) (CC BY-SA 4.0)</sub>
 
 - Adresi yaz: haber, Vikipedi, mağaza, X… Sayfa kayar, yaklaşır, önemli cümleleri boyanır
-- 8 çekim (kaydır, yaklaş, vurgula, ışık tut, daktilo, eğik çek, katmanlar, süzül) ve 6 hazır
+- 9 çekim (kaydır, yaklaş, vurgula, ışık tut, daktilo, tıkla, eğik çek, katmanlar, süzül) ve 6 hazır
   düzen. Sayfada bir yere tıklayıp ya da kutu çizip kendi çekimini eklersin
 - Kapalı bölümler kendiliğinden açılır; başlıklardan ya da arayarak istediğin yere gidersin
+- **Sayfadan sayfaya:** imleç bağlantıya basar, açılan sayfa aynı videoda sürer
+- **Anlatım:** her çekime ne söyleneceğini yaz; okut ya da kendin konuş. Çekim sese uyar, altyazısı da çıkar
 - Bütün sayfayı tek uzun resim olarak kurguya alabilirsin
 - Çerez uyarıları, reklamlar ve üyelik pencereleri gizlenir
 - Dikey, kare ya da yatay; 60 kare; kaydırma, tuş ve kalem sesleriyle
@@ -93,9 +101,11 @@ olarak **dikey 9:16 shorts** kliplerine çeviren, tamamen **bilgisayarında
   yakınlaşma, flaş, kararma ya da titreme
 - **Hız ve tekrar:** klibi ya da tek bir parçayı yavaşlat / hızlandır (ses incelmez), kareyi
   dondur, tekrar göster, en güçlü anı başa koy
-- **Ses:** 19 hazır ses efekti, mikrofonla konuşma, yazıyı okutma, ses değiştirme, gürültü
+- **Ses:** 22 hazır ses efekti, mikrofonla konuşma, yazıyı okutma, ses değiştirme, gürültü
   temizleme, bip, konuşunca kendiliğinden kısılan müzik
-- Sessizlikleri tek tıkla kesme, titremeyi alma, 60 kare çıktı, kapak yapma, her adımı geri alma.
+- **Girişi farklı sürümler:** aynı klibi birkaç başlangıçla çıkar, hangisinin tuttuğunu gör
+- **Kapak:** yazı, resim, logo ve emoji katmanlarıyla; sonra yine açıp düzeltebilirsin
+- Sessizlikleri tek tıkla kesme, titremeyi alma, 60 kare çıktı, her adımı geri alma.
   Önizlemede ne görürsen videoda o çıkar; uygulama kapansa bile düzenlemen kaybolmaz
 
 ## Seç ve paylaş
@@ -103,6 +113,7 @@ olarak **dikey 9:16 shorts** kliplerine çeviren, tamamen **bilgisayarında
 - **Telefondan seç:** karekodu okut; sağa kaydır olur, sola kaydır olmaz
 - **YouTube:** uygulamadan yükle ya da günlere dağıt (bir kez Google bağlantı dosyası ister,
   nasıl alınacağı uygulamada yazar). TikTok'ta sayfayı, başlığı ve videoyu hazır getirir
+- Birden çok videoyu birlikte sakla ya da sil
 - Klipleri tek videoda birleştir, MP4 ya da M4V kaydet, Premiere / DaVinci Resolve'a XML gönder
 
 Türkçe ve İngilizce arayüz, dört tema, değiştirilebilen klavye kısayolları.
