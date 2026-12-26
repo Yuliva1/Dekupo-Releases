@@ -1,200 +1,135 @@
-<img src="docs/dekupo.png" width="128" align="right" alt="">
+<img src="docs/dekupo.png" width="120" align="right" alt="">
 
 # Dekupo
 
-Uzun yayınlarını ve videolarını (YouTube, Kick ya da kendi dosyan) otomatik
-olarak **dikey 9:16 shorts** kliplerine çeviren, tamamen **bilgisayarında
-çalışan** bir Windows uygulaması. Sen paylaşmadıkça videoların hiçbir yere yüklenmez.
+Dekupo, Windows için bir video düzenleme programı. Çok izli zaman çizgisi, hareketli yazı ve grafik
+masası, altyazı, renk ve ses aynı pencerede. Uzun bir yayın verirsen içinden short çıkarır, bir web
+sayfasının adresini verirsen onu videoya çevirir.
 
-> Uygulamanın adı 1.7.0'a kadar **Shorts Studio** idi. Üstüne kurabilirsin: kliplerin, ayarların ve
-> anahtarın aynen kalır.
+Hepsi kendi bilgisayarında çalışır. Videoların, sen paylaşmadıkça bir yere yüklenmez.
 
-![Klip editörü](docs/editor.jpg)
+[**Son sürümü indir**](https://github.com/Yuliva1/Dekupo-Releases/releases/latest) · Windows 10 ve 11, 64 bit
 
-## Klipleri kendisi bulur
+![Kurgu masası: çok izli zaman çizgisi, geçişler ve renk göstergeleri](docs/kurgu.jpg)
 
-- Konuşmayı yazıya döker (Whisper), heyecanlı ve komik anları bulur; yayın chat'ini de okur
-- Yüz/hareket takipli kadraj; kamera üstte oyun altta, oyunun üstünde yuvarlak kamera ya da
-  iki kişiyi üst üste gösteren podcast düzeni
-- **Yayın sürerken klip:** süren bir yayının bağlantısını ver, klipler yayın bitmeden çıkmaya
-  başlasın
-- **Otomasyon:** OBS kayıt klasörünü izle, Kick/YouTube kanallarını takip et. Yayını kapat,
-  klipler hazır olsun. OBS'te kayıt sırasında işaretlediğin anlar doğrudan klip olur
-- **Söz arama:** "çekiliş" yaz, bütün yayınlarında söylendiği anlar çıksın
-- Beğendiğin ve beğenmediğin kliplerden, istersen YouTube izlenmelerinden öğrenir
+## Kurgu
 
-## Kurgu masası: videonu sıfırdan kur
+İstediğin kadar görüntü ve ses izi açabilirsin. Yer, boy, dönme, opaklık, ses ve efektler anahtar kareyle
+hareket eder. 46 geçiş ve 49 efekt var; kendi ayarladıklarını da hazır olarak saklarsın. Premiere'e alışkınsan
+tuşları tek tıkla onun düzenine çevirebilirsin. Bir şeyin yerini bulamazsan `Ctrl+F`'e basıp adını yaz.
 
-![Kurgu masası](docs/kurgu.jpg)
+Konuşmalı videoyu yazısından da kesebilirsin. Dekupo konuşmayı yazıya döker, sildiğin cümlenin görüntüsü de
+çizgiden çıkar. Sessiz yerleri ve "ııı"ları birlikte temizler. Aynı anı birkaç kamerayla çektiysen videoları
+seslerinden hizalar, oynarken `1` ile `9` arasındaki tuşlarla kamera değiştirirsin.
 
-- **Şablonlar:** önce ve sonra, en iyi üç an, slayt, tepki, ürün tanıtımı… Dosyalarını bırak, yerlerine otursunlar.
-  Kendi kurgunu da şablon yapabilirsin
-- **Marka:** renklerin, kendi yazı tiplerin ve logon bir kez girilir, bütün hazırlar onlarla gelir
-- İstediğin kadar görüntü ve ses izi. Böl, jiletle, kaydır, araya koy, çekerek hızlandır; istersen tek tıkla
-  Premiere'in tuş düzenine geç
-- **Ara ya da yap** (`Ctrl+F`): efektin, ayarın ya da komutun adını yaz; yerini gösterir ya da hemen yapar
-- **Yazıdan kurgu:** konuşma yazıya dökülür, cümleyi silersen görüntüsü de gider. Sessizlikler ve "ııı"lar
-  tek tıkla temizlenir
-- **Çok kamera:** aynı anı çeken videolar seslerinden hizalanır, oynatırken `1`–`9` ile geçersin
-- **Takip:** gösterdiğin kişiyi kadrajda tutar, üstüne mozaik koyar ya da yazıyı peşine takar
-- **Sözlere göre görüntü:** klasöründeki `araba.mp4`, araba denince ekrana gelir
-- **Çekim:** fotoğrafı ya da ekran görüntüsünü canlandır. Kamera uzun resmi gezer, yazıya yaklaşır; kalem cümleyi
-  boyar, ışık gösterdiğin yere vurur. Yazının üstünden sürüklemen yeter. Videoda da var
-- **Short'u katman katman aç:** görüntü, altyazı, yazı, resim, renk ve ses ayrı ayrı gelir; hepsi değişir
-- **Birden çok çizgi:** aynı projede ayrı çizgiler, bir çizgi ötekinin içinde
-- Kesikleri klavyeyle kare kare düzelt, kaynağı kurgunun yanında izle, anahtarları klibin üstünde sürükle
-- Medya klasörleri, ses mikseri, renkli ve notlu işaretler, geri alma adımlarının listesi
-- **Müzikle kımıldasın:** klipler vuruşlarla büyür, zıplar, titrer
-- 49 efekt, 46 geçiş, filtreler ve ayrıntılı renk, renk göstergeleri, başka klibe benzetme, maske, yeşil perde
-- Yer, boy, dönme, opaklık, ses ve efektler anahtar kareyle hareket eder; hız eğrisi ve geri oynatma
-- Ekolayzer, düzey eşitleme, ses göstergesi; konuşunca kısılan müzik; kelime kelime altyazı
-- Bilgisayarındaki dosyalar, uygulamadaki klipler, mikrofon ve web sayfaları tek çizgide
-- Kendi efekt, geçiş ve hareket hazırların; eski hâllere dönme; medyasıyla tek dosyada taşıma
-- Dikey, kare ve yatay video tek seferde; saydam video; 4K'ya ve 60 kareye kadar. Önizlemede ne görürsen
-  videoda o çıkar. Kurgu Premiere'e XML olarak da gider
+Renk için filtreler, ayrıntılı ayar ve göstergeler var, bir klibin rengini ötekine benzetebilirsin. Seste
+ekolayzer, düzey eşitleme ve biri konuşunca kısılan müzik bulunuyor. Görüntüdeki bir kişiyi takip ettirip
+kadrajda tutabilir, yüzünü mozaikleyebilir ya da yanına yazı iliştirebilirsin.
 
-## Hareket masası: yazıyı, şekli, logoyu canlandır
+Boş çizgiden başlamak istemezsen on şablon hazır: önce ve sonra, en iyi üç an, slayt, tepki, ürün tanıtımı
+gibi. Dosyalarını bırakırsın, yerlerine otururlar. Renklerini, yazı tiplerini ve logonu bir kez girersen
+şablonlar ve hazır yazılar onlarla gelir.
 
-![Hareket masası](docs/hareket.jpg)
+Video 4K'ya ve 60 kareye kadar çıkar. Dikey, kare ve yatay sürümleri birlikte alabilirsin. Kurgu, Premiere
+için XML olarak da kaydedilir.
 
-- After Effects'e benzer: katmanlar, anahtar kareler, elle çizilen hız eğrileri, maskeler, birbirine bağlı
-  katmanlar, hareket bulanıklığı
-- **53 hazır hareket:** alt bant, haber bandı, bitiş ekranı, mesajlaşma, anket, grafik, konfeti, elle çizilmiş oklar… Sürükle,
-  yazısını ve rengini değiştir
-- **Tek tıkla canlandır:** girerken, çıkarken ve dururken 32 hareket; harf harf, kelime kelime gelen 16 yazı hareketi
-- Kalemle çiz, SVG logonu aç; çizginin çizilerek belirmesi, renklerinin değişmesi, bir biçimin ötekine dönüşmesi
-- Üç boyutlu katmanlar, kalınlığı olan yazılar ve önizlemede tutup döndürdüğün bir kamera
-- Parçacıklar (kar, kıvılcım, konfeti, kendi resmin), müziği dinleyen ses dalgası, daire ya da çizdiğin yol üstünde yazı
-- Videodaki bir şeyi göster, katman peşinden gitsin
-- Bilenler için formüller: `wiggle`, `loopOut`, `time`…
-- Kurgudaki klipleri seçip tek tuşla harekete çevirebilirsin. Hareket, kurguda tek bir klip gibi durur
+## Hareket
 
-## Web sayfasını videoya çevirir
+![Hareket masası: katmanlar, anahtar kareler ve üç boyutlu başlık](docs/hareket.jpg)
 
-![Web sayfasından video](docs/web-sayfasi.jpg)
+Açılış yazısı, alt bant, logo animasyonu gibi işler için After Effects'e benzeyen ayrı bir masa var. Katmanlar,
+anahtar kareler, hız eğrileri, maskeler, parçacıklar, üç boyutlu katmanlar ve kamera burada. Kalemle
+çizebilir ya da SVG dosyanı açabilirsin. Formül yazmayı bilenler için `wiggle`, `loopOut` ve `time` de çalışır.
 
-<sub>Örnek sayfa: Vikipedi, [Mars](https://tr.wikipedia.org/wiki/Mars) (CC BY-SA 4.0)</sub>
+Sıfırdan uğraşmak istemezsen 53 hazır hareketten birini sürükleyip yazısını ve rengini değiştir. Haber bandı,
+bitiş ekranı, mesajlaşma, grafik, konfeti ve elle çizilmiş oklar bunların arasında. Yaptığın hareket kurguda
+tek bir klip olarak durur, çift tıklayınca içi açılır.
 
-- Adresi yaz: haber, Vikipedi, mağaza, X… Sayfa kayar, yaklaşır, önemli cümleleri boyanır
-- 9 çekim (kaydır, yaklaş, vurgula, ışık tut, daktilo, tıkla, eğik çek, katmanlar, süzül) ve 6 hazır
-  düzen. Sayfada bir yere tıklayıp ya da kutu çizip kendi çekimini eklersin
-- Kapalı bölümler kendiliğinden açılır; başlıklardan ya da arayarak istediğin yere gidersin
-- **Sayfadan sayfaya:** imleç bağlantıya basar, açılan sayfa aynı videoda sürer
-- **Anlatım:** her çekime ne söyleneceğini yaz; okut ya da kendin konuş. Çekim sese uyar, altyazısı da çıkar
-- Bütün sayfayı tek uzun resim olarak kurguya alabilirsin
-- Çerez uyarıları, reklamlar ve üyelik pencereleri gizlenir
-- Dikey, kare ya da yatay; 60 kare; kaydırma, tuş ve kalem sesleriyle
-- Tek başına video olur, bir klibin üstüne konur ya da kurgu masasının çizgisine girer
+## Web sayfasından video
 
-## Klip editörü
+![Bir sayfanın cümleleri fosforlu kalemle boyanırken](docs/web-sayfasi.jpg)
 
-- **Montajı yap:** tek tuşla sessiz yerleri keser, güçlü sözde yaklaşır, geçiş ve ses koyar
-- **17 altyazı stili**, canlı önizlemeli galeriden. Türkçe harfleri tam destekleyen fontlar
-  uygulamayla gelir. Önemli kelimeler büyüyebilir; kendi stilini kaydedersin
-- **İngilizce altyazı:** Türkçe konuşmayı çevirir (internetsiz); istersen iki dil alt alta
-- **Şablonlar:** Haber, Son dakika, Oyun, Podcast, Sinema… Tek tıkla altyazı, başlık, renk ve
-  geçiş birlikte değişir. Kendi şablonunu yap, dosya olarak arkadaşına yolla
-- **Başlık ve yazılar:** 12 stil; önizlemede tut taşı, köşesinden büyüt, çift tıklayıp yerinde yaz
-- **Üstüne koy:** logo, resim, emoji, video, GIF, yeşil perde, akan sohbet, bulanık gizleme
-  kutusu. Hepsi yürüyebilir ya da görüntüdeki bir şeyi takip edebilir
-- **Filtreler ve geçişler:** 11 hazır renk, kendi `.cube` dosyan, elle renk ayarı; kesiklerde
-  yakınlaşma, flaş, kararma ya da titreme
-- **Hız ve tekrar:** klibi ya da tek bir parçayı yavaşlat / hızlandır (ses incelmez), kareyi
-  dondur, tekrar göster, en güçlü anı başa koy
-- **Ses:** 22 hazır ses efekti, mikrofonla konuşma, yazıyı okutma, ses değiştirme, gürültü
-  temizleme, bip, konuşunca kendiliğinden kısılan müzik
-- **Girişi farklı sürümler:** aynı klibi birkaç başlangıçla çıkar, hangisinin tuttuğunu gör
-- **Kapak:** yazı, resim, logo ve emoji katmanlarıyla; sonra yine açıp düzeltebilirsin
-- Sessizlikleri tek tıkla kesme, titremeyi alma, 60 kare çıktı, her adımı geri alma.
-  Önizlemede ne görürsen videoda o çıkar; uygulama kapansa bile düzenlemen kaybolmaz
+<sub>Resimdeki sayfa: Vikipedi, [Mars](https://tr.wikipedia.org/wiki/Mars) (CC BY-SA 4.0)</sub>
 
-## Seç ve paylaş
+Haber, Vikipedi, mağaza ya da bir X gönderisi: adresi yapıştırırsın, sayfa kayar, önemli yere yaklaşır,
+cümleler fosforlu kalemle boyanır. İmleç bir bağlantıya basıp öteki sayfaya geçebilir. Her çekime ne
+söyleneceğini yazarsan bilgisayara okutabilir ya da kendin konuşabilirsin; çekim sese göre uzar, altyazısı da
+çıkar. Çerez uyarılarını ve reklamları gizler.
 
-- **Telefondan seç:** karekodu okut; sağa kaydır olur, sola kaydır olmaz
-- **YouTube:** uygulamadan yükle ya da günlere dağıt (bir kez Google bağlantı dosyası ister,
-  nasıl alınacağı uygulamada yazar). TikTok'ta sayfayı, başlığı ve videoyu hazır getirir
-- Birden çok videoyu birlikte sakla ya da sil
-- Klipleri tek videoda birleştir, MP4 ya da M4V kaydet, Premiere / DaVinci Resolve'a XML gönder
+Sonuç tek başına bir video olur, bir klibin üstüne konur ya da kurgudaki çizgiye girer.
 
-Türkçe ve İngilizce arayüz, dört tema, değiştirilebilen klavye kısayolları.
+## Yayından short
 
-| Şablonlar | Filtreler |
-|---|---|
-| ![Şablonlar](docs/sablonlar.jpg) | ![Renk filtreleri](docs/filtreler.jpg) |
+![Bir yayının heyecan grafiği ve içinden çıkan dört klip](docs/klipler.jpg)
 
-| Klipler | Yeni video |
-|---|---|
-| ![Bir videonun klipleri](docs/klipler.jpg) | ![Yeni video](docs/yeni-video.jpg) |
+YouTube ya da Kick bağlantısı ver, ya da bilgisayarındaki bir videoyu seç. Dekupo konuşmayı yazıya döker,
+yayının sesine ve sohbetine bakar, ilgi çekici anları dikey klip olarak önüne koyar. Yayın sürerken de
+çalışır. OBS'in kayıt klasörünü ya da bir kanalı izlemesini istersen, yayın bittikten sonra klipleri
+kendiliğinden çıkarır.
 
-| Kitaplık | Açık tema |
-|---|---|
-| ![Kitaplık](docs/kitaplik.jpg) | ![Açık temada editör](docs/acik-tema.jpg) |
+![Klip düzenleyici: altyazı stilleri ve klibin zaman çizgisi](docs/duzenle.jpg)
 
-## İndir
+Klipler kadrajı ve altyazısı yapılmış gelir, istediğin yerini değiştirirsin. 17 altyazı stili var ve Türkçe
+harflerin hepsi düzgün görünür. Başlık, müzik, efekt ve kapak da aynı ekranda. Daha fazlası gerekirse klip,
+kurgu masasında katman katman açılır.
 
-Sağdaki **Releases** bölümünden en son `Dekupo-Setup-x.y.z.exe`
-dosyasını indir ve çalıştır. Yönetici izni gerekmez.
+Telefonundan karekod okutup klipleri sağa sola kaydırarak seçebilirsin. YouTube'a uygulamadan yüklenir (bir
+kez Google'dan bağlantı dosyası almak gerekiyor, nasıl alınacağı uygulamada yazıyor). TikTok için sayfayı,
+başlığı ve videoyu hazırlar, paylaşmak sana kalır.
 
-> İlk çalıştırmada Windows "kişisel bilgisayarınızı korudu" diyebilir
-> (dosya imzasız). **Ek bilgi → Yine de çalıştır**'a bas.
+## Kurulum
 
-## Anahtar
+1. [Son sürümün](https://github.com/Yuliva1/Dekupo-Releases/releases/latest) altındaki `Dekupo-Setup` dosyasını
+   indirip çalıştır. Yönetici izni istemez.
+2. Windows "Kişisel bilgisayarınızı korudu" derse **Ek bilgi**'ye, sonra **Yine de çalıştır**'a bas. Kurulum
+   dosyası henüz imzalı olmadığı için soruyor.
+3. Açılan ekrana kullanım anahtarını yapıştır.
 
-Uygulama bir **kullanım anahtarıyla** açılır. Anahtarlar şimdilik elden veriliyor; uygulamanın
-sahibinden iste.
+Anahtarlar şimdilik elden veriliyor, yoksa uygulamanın sahibinden iste. Süresi dolan anahtar hiçbir şeyi
+silmez; yenisini girince kaldığın yerden devam edersin.
 
-- İlk açılışta gelen ekrana, sana gönderilen mesajı olduğu gibi yapıştırman yeterli
-- Anahtar süreli ya da süresiz olabilir; kalan süre Ayarlar'da yazar
-- Yalnız bir bilgisayara verilecekse, kilit ekranında yazan bilgisayar kodunu gönder
-- Süre dolunca kliplerin ve ayarların silinmez; yeni anahtar girince kaldığın yerden devam edersin
+Yeni sürüm çıkınca uygulama haber verir ve tek tıkla güncellenir. Kliplerin, kurguların ve ayarların yerinde
+kalır.
 
-## Gereksinimler
+## Bilgisayarında ne olmalı
 
-- Windows 10 / 11, 64 bit
-- ~6 GB boş disk (uygulama + konuşma tanıma modeli)
-- İnternet: ilk videoda konuşma modelini indirmek için (~1,6–3 GB, bir kez), bağlantıdan video
-  alırken ve web sayfası açarken. Uygulama ayrıca yeni sürüme ve iptal edilen anahtarların
-  listesine bakar; bunu yaparken senden bilgi göndermez
-- Discord açıksa profilinde ne yaptığın ve videonun adı görünür. Ayarlar › Genel'den adı gizleyebilir ya da
-  hepsini kapatabilirsin
-- Kullanım anahtarı
-- Web sayfasından video ve kurgu masasından video üretmek için Microsoft Edge (Windows'ta hazır gelir) ya da Chrome
-- **Önerilen:** NVIDIA ekran kartı (GTX 1060 / RTX 2060 ve üstü). Uygulama
-  kartı görürse "GPU paketini indir" önerir; işleme 5–10 kat hızlanır. Kart
-  yoksa işlemcide, daha hafif bir modelle çalışır: 1 saatlik yayın güçlü bir
-  işlemcide 1 saate yakın sürer. Kalan süre ekranda yazar.
-- AMD ve Intel kartlarıyla video kodlama da var, ama gerçek kartta henüz denenmedi;
-  olmazsa işlemciyle sürer. Konuşma tanıma bu kartlarda işlemcide çalışır.
+Windows 10 ya da 11 (64 bit) ve yaklaşık 6 GB boş yer yeterli. Kurgudan ve web sayfasından video üretirken
+Microsoft Edge ya da Chrome kullanılır; Edge Windows'la birlikte gelir.
 
-## Güncellemeler
+NVIDIA ekran kartı (GTX 1060, RTX 2060 ve üstü) şart değil ama yayın işlemeyi 5-10 kat hızlandırır. Uygulama
+kartı görürse gereken paketi indirmeyi önerir. Kart yoksa daha hafif bir modelle işlemcide çalışır; bir
+saatlik yayın güçlü bir işlemcide bir saate yakın sürer. AMD ve Intel kartlarla video kodlama da var, ama
+bunu gerçek bir kartta henüz denemedim. Olmazsa işlemciyle devam eder.
 
-Uygulama açılışta yeni sürüm olup olmadığına bakar (Ayarlar'dan kapatılabilir)
-ve tek tıkla günceller. Klipler ve ayarların korunur.
+Arayüz Türkçe ve İngilizce, dört teması var.
 
-## Sorun mu var?
+## İnternet ve gizlilik
 
-Ayarlar → **Sorun bildir → Tanı dosyasını kaydet**, sonra bu sayfadaki
-**Issues** bölümünden sorunu anlatıp dosyayı ekle. Tanı dosyasında video,
-başlık ve dosya adı bulunmaz.
+İlk videoda konuşma tanıma modeli iner (1,6-3 GB, bir kez). Bunun dışında internet, bağlantıdan video alırken
+ve web sayfası açarken gerekir. Uygulama açılışta yeni sürüme ve iptal edilmiş anahtarların listesine bakar,
+bunu yaparken senden bilgi göndermez.
 
-## İsteğe bağlı: yapay zekâ sıralaması
+Discord açıksa profilinde Dekupo'da ne yaptığın ve videonun adı görünür. Ayarlar › Genel'den adı
+gizleyebilir ya da hepsini kapatabilirsin.
 
-[Ollama](https://ollama.com) kurup `ollama pull qwen2.5:7b` dersen, Ayarlar →
-"Yapay zekâ ile yeniden sırala" ile aday anları yerel bir dil modeline
-okutabilirsin. Bu da tamamen bilgisayarında çalışır.
+## Bir sorun olursa
 
-## Lisanslar
+Ayarlar'da **Sorun bildir → Tanı dosyasını kaydet** de, sonra bu sayfadaki
+[Issues](https://github.com/Yuliva1/Dekupo-Releases/issues) bölümünde ne olduğunu anlatıp dosyayı ekle. Tanı
+dosyasında video, başlık ve dosya adı bulunmaz.
 
-Üçüncü taraf bileşenler ve lisansları kurulumda ve `THIRD_PARTY.txt`
-dosyasında listelenir (FFmpeg GPL v3 dahil).
+Kullanılan açık kaynak bileşenler ve lisansları kurulumla gelen `THIRD_PARTY.txt` dosyasında yazıyor (FFmpeg,
+GPL v3 dahil).
 
 ---
 
-**English:** Dekupo turns long streams and videos into vertical 9:16
-shorts with captions, entirely on your Windows PC. It also has a multi-track
-editing desk (text-based editing, multi-camera, tracking, Premiere XML export), a
-motion graphics desk (layers, keyframes, 3D camera, expressions) and can turn a web
-page into a video. Download
-the latest `Dekupo-Setup-x.y.z.exe` from **Releases**. The interface
-switches to English automatically when Windows isn't Turkish (or pick it in
-Settings).
+### In English
+
+Dekupo is a video editor for Windows. It has a multi-track timeline with text-based editing and multi-camera
+switching, and a separate motion desk with layers, keyframes, masks and a 3D camera. It can also turn a web page
+into a video, or go through a long stream and cut captioned vertical shorts out of it. Everything runs on your
+own PC.
+
+Download the latest `Dekupo-Setup` file from [Releases](https://github.com/Yuliva1/Dekupo-Releases/releases/latest).
+You need a key to open the app, and keys are handed out personally for now. The interface switches to English when
+Windows is not in Turkish.
