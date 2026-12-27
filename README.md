@@ -83,13 +83,12 @@ başlığı ve videoyu hazırlar, paylaşmak sana kalır.
    indirip çalıştır. Yönetici izni istemez.
 2. Windows "Kişisel bilgisayarınızı korudu" derse **Ek bilgi**'ye, sonra **Yine de çalıştır**'a bas. Kurulum
    dosyası henüz imzalı olmadığı için soruyor.
-3. Açılan ekrana kullanım anahtarını yapıştır ya da anahtarın hesabındaysa giriş yap.
+3. Açılan ekranda **Giriş yap**'a bas. Tarayıcıda dekupo.com açılır, Discord ile girersin. Hesabın yoksa ilk
+   girişte açılır.
 
-Anahtarlar şimdilik elden veriliyor, yoksa uygulamanın sahibinden iste. Süresi dolan anahtar hiçbir şeyi
-silmez; yenisini girince kaldığın yerden devam edersin.
-
-Hesap isteğe bağlı. Discord ile girersin, anahtarın hesabında durur ve Dekupo'yu başka bir bilgisayara kurunca onu
-yeniden yapıştırman gerekmez.
+Dekupo hesabına anahtar verilince açılır. Anahtarlar şimdilik [Discord sunucusundan](https://discord.gg/p9uJ8AaAbn)
+veriliyor: bir kez giriş yap, sonra oradan iste. Verilince program kendiliğinden açılır, bir şey yapıştırman gerekmez.
+Süresi dolan anahtar hiçbir şeyi silmez; yenisi verilince kaldığın yerden devam edersin.
 
 Yeni sürüm çıkınca uygulama haber verir ve tek tıkla güncellenir. Kliplerin, kurguların ve ayarların yerinde
 kalır.
@@ -109,9 +108,9 @@ Arayüz Türkçe ve İngilizce, dört teması var.
 ## İnternet ve gizlilik
 
 İlk videoda konuşma tanıma modeli iner (1,6-3 GB, bir kez). Bunun dışında internet, bağlantıdan video alırken
-ve web sayfası açarken gerekir. Uygulama açılışta yeni sürüme ve iptal edilmiş anahtarların listesine bakar,
-bunu yaparken senden bilgi göndermez. Hesabına girdiysen dekupo.com'a da bağlanır; neyin saklandığı
-[gizlilik sayfasında](https://dekupo.com/gizlilik/) yazıyor.
+ve web sayfası açarken gerekir. Uygulama açılışta yeni sürüm var mı diye GitHub'a bakar. Açık
+durdukça birkaç dakikada bir dekupo.com'a bağlanıp hesabında anahtar olup olmadığını sorar. İnternetsiz üç güne kadar
+çalışır. Videoların gönderilmez; neyin saklandığı [gizlilik sayfasında](https://dekupo.com/gizlilik/) yazıyor.
 
 Üst çubuktaki saat Dekupo'da ne kadar zaman geçirdiğini gösterir. Bu süre yalnız kendi bilgisayarında durur,
 uygulamayı kaldırıp yeniden kursan da kaybolmaz.
