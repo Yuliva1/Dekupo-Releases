@@ -15,14 +15,17 @@ Hepsi kendi bilgisayarında çalışır. Videoların, sen paylaşmadıkça bir y
 ## Kurgu
 
 İstediğin kadar görüntü ve ses izi açabilirsin. Yer, boy, dönme, opaklık, ses ve efektler anahtar kareyle
-hareket eder. 46 geçiş ve 49 efekt var; kendi ayarladıklarını da hazır olarak saklarsın. Premiere'e alışkınsan
+hareket eder. 51 geçiş ve 67 efekt var; kendi ayarladıklarını da hazır olarak saklarsın. Premiere'e alışkınsan
 tuşları tek tıkla onun düzenine çevirebilirsin. Bir şeyin yerini bulamazsan `Ctrl+F`'e basıp adını yaz.
 
 Konuşmalı videoyu yazısından da kesebilirsin. Dekupo konuşmayı yazıya döker, sildiğin cümlenin görüntüsü de
 çizgiden çıkar. Sessiz yerleri ve "ııı"ları birlikte temizler. Aynı anı birkaç kamerayla çektiysen videoları
 seslerinden hizalar, oynarken `1` ile `9` arasındaki tuşlarla kamera değiştirirsin.
 
-Renk için filtreler, ayrıntılı ayar ve göstergeler var, bir klibin rengini ötekine benzetebilirsin. Seste
+Uzun bir kaydı sahnelerine kendisi böler. Elde çekilmiş görüntünün titremesini alır, yavaşlattığın klipte
+aradaki kareleri hesaplar, SRT altyazı dosyalarını açıp kaydeder.
+
+Renk için filtreler, renk tekerleri ve göstergeler var, bir klibin rengini ötekine benzetebilirsin. Seste
 ekolayzer, düzey eşitleme ve biri konuşunca kısılan müzik bulunuyor. Görüntüdeki bir kişiyi takip ettirip
 kadrajda tutabilir, yüzünü mozaikleyebilir ya da yanına yazı iliştirebilirsin.
 
@@ -30,8 +33,8 @@ Boş çizgiden başlamak istemezsen on şablon hazır: önce ve sonra, en iyi ü
 gibi. Dosyalarını bırakırsın, yerlerine otururlar. Renklerini, yazı tiplerini ve logonu bir kez girersen
 şablonlar ve hazır yazılar onlarla gelir.
 
-Video 4K'ya ve 60 kareye kadar çıkar. Dikey, kare ve yatay sürümleri birlikte alabilirsin. Kurgu, Premiere
-için XML olarak da kaydedilir.
+Video 4K'ya ve 60 kareye kadar çıkar. Dikey, kare ve yatay sürümleri birlikte alabilirsin; işler
+sıraya girer, sen çalışmaya devam edersin. GIF ve yalnız ses de çıkar. Kurgu, Premiere için XML olarak da kaydedilir.
 
 ## Hareket
 
@@ -39,9 +42,10 @@ için XML olarak da kaydedilir.
 
 Açılış yazısı, alt bant, logo animasyonu gibi işler için After Effects'e benzeyen ayrı bir masa var. Katmanlar,
 anahtar kareler, hız eğrileri, maskeler, parçacıklar, üç boyutlu katmanlar ve kamera burada. Kalemle
-çizebilir ya da SVG dosyanı açabilirsin. Formül yazmayı bilenler için `wiggle`, `loopOut` ve `time` de çalışır.
+çizebilir, SVG ya da Lottie dosyanı açabilirsin. Konuşmayı söylendikçe gelen yazıya, Excel'den yapıştırdığın
+tabloyu grafiğe çevirir. Formül yazmayı bilenler için `wiggle`, `loopOut` ve `time` de çalışır.
 
-Sıfırdan uğraşmak istemezsen 53 hazır hareketten birini sürükleyip yazısını ve rengini değiştir. Haber bandı,
+Sıfırdan uğraşmak istemezsen 66 hazır hareketten birini sürükleyip yazısını ve rengini değiştir. Haber bandı,
 bitiş ekranı, mesajlaşma, grafik, konfeti ve elle çizilmiş oklar bunların arasında. Yaptığın hareket kurguda
 tek bir klip olarak durur, çift tıklayınca içi açılır.
 
@@ -63,7 +67,8 @@ Sonuç tek başına bir video olur, bir klibin üstüne konur ya da kurgudaki ç
 ![Bir yayının heyecan grafiği ve içinden çıkan dört klip](docs/klipler.jpg)
 
 YouTube ya da Kick bağlantısı ver, ya da bilgisayarındaki bir videoyu seç. Dekupo konuşmayı yazıya döker,
-yayının sesine ve sohbetine bakar, ilgi çekici anları dikey klip olarak önüne koyar. Yayın sürerken de
+yayının sesine ve sohbetine bakar, ilgi çekici anları dikey klip olarak önüne koyar. İstersen önce anları
+gösterir, yalnız seçtiklerini üretir. Yayın sürerken de
 çalışır. OBS'in kayıt klasörünü ya da bir kanalı izlemesini istersen, yayın bittikten sonra klipleri
 kendiliğinden çıkarır.
 
@@ -86,9 +91,9 @@ başlığı ve videoyu hazırlar, paylaşmak sana kalır.
 3. Açılan ekranda **Giriş yap**'a bas. Tarayıcıda dekupo.com açılır, Discord ile girersin. Hesabın yoksa ilk
    girişte açılır.
 
-Dekupo hesabına anahtar verilince açılır. Anahtarlar şimdilik [Discord sunucusundan](https://discord.gg/p9uJ8AaAbn)
-veriliyor: bir kez giriş yap, sonra oradan iste. Verilince program kendiliğinden açılır, bir şey yapıştırman gerekmez.
-Süresi dolan anahtar hiçbir şeyi silmez; yenisi verilince kaldığın yerden devam edersin.
+Dekupo, hesabına erişim verilince açılır. Erişim şimdilik [Discord sunucusundan](https://discord.gg/p9uJ8AaAbn)
+veriliyor: bir kez giriş yap, sonra oradan iste. Verilince program kendiliğinden açılır. Süren dolunca hiçbir şey
+silinmez, uzatılınca kaldığın yerden devam edersin.
 
 Yeni sürüm çıkınca uygulama haber verir ve tek tıkla güncellenir. Kliplerin, kurguların ve ayarların yerinde
 kalır.
@@ -109,7 +114,7 @@ Arayüz Türkçe ve İngilizce, dört teması var.
 
 İlk videoda konuşma tanıma modeli iner (1,6-3 GB, bir kez). Bunun dışında internet, bağlantıdan video alırken
 ve web sayfası açarken gerekir. Uygulama açılışta yeni sürüm var mı diye GitHub'a bakar. Açık
-durdukça birkaç dakikada bir dekupo.com'a bağlanıp hesabında anahtar olup olmadığını sorar. İnternetsiz üç güne kadar
+durdukça birkaç dakikada bir dekupo.com'a bağlanıp hesabında erişim olup olmadığını sorar. İnternetsiz üç güne kadar
 çalışır. Videoların gönderilmez; neyin saklandığı [gizlilik sayfasında](https://dekupo.com/gizlilik/) yazıyor.
 
 Üst çubuktaki saat Dekupo'da ne kadar zaman geçirdiğini gösterir. Bu süre yalnız kendi bilgisayarında durur,
@@ -137,5 +142,5 @@ into a video, or go through a long stream and cut captioned vertical shorts out 
 own PC.
 
 Download the latest `Dekupo-Setup` file from [Releases](https://github.com/Yuliva1/Dekupo-Releases/releases/latest).
-You need a key to open the app, and keys are handed out personally for now. The interface switches to English when
+You sign in with Discord, and the app opens once your account has access. Access is given out personally for now. The interface switches to English when
 Windows is not in Turkish.
