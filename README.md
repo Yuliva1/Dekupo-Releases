@@ -114,7 +114,7 @@ Arayüz Türkçe ve İngilizce, dört teması var.
 
 İlk videoda konuşma tanıma modeli iner (1,6-3 GB, bir kez). Bunun dışında internet, bağlantıdan video alırken
 ve web sayfası açarken gerekir. Uygulama açılışta yeni sürüm var mı diye GitHub'a bakar. Açık
-durdukça birkaç dakikada bir dekupo.com'a bağlanıp hesabında erişim olup olmadığını sorar. İnternetsiz üç güne kadar
+durdukça yarım saatte bir dekupo.com'a bağlanıp hesabında erişim olup olmadığını sorar. İnternetsiz üç güne kadar
 çalışır. Videoların gönderilmez; neyin saklandığı [gizlilik sayfasında](https://dekupo.com/gizlilik/) yazıyor.
 
 Üst çubuktaki saat Dekupo'da ne kadar zaman geçirdiğini gösterir. Bu süre yalnız kendi bilgisayarında durur,
